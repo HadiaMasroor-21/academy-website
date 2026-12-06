@@ -81,7 +81,7 @@ nav a:hover {
   background:
     linear-gradient(rgba(123, 30, 43, 0.2), rgba(123, 30, 43, 0.1)),
     url("images/pexels-cottonbro-7395911.jpg") center / cover no-repeat;
-  animation: slideDown 2.5s ease-out both;
+  animation: slideDown 2.7s ease-out both;
 }
 
 @keyframes slideDown {
