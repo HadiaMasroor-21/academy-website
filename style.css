@@ -19,8 +19,8 @@ header {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
-  padding: 16px 24px;
+  gap: 14px;
+  padding: 16px 26px;
   background: var(--main);
   color: var(--bg);
 }
@@ -38,4 +38,34 @@ nav a {
 
 nav a:hover {
   text-decoration: underline;
+}
+
+/* hero section */
+
+.hero {
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.hero h1 {
+  color: var(--main);
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  margin-bottom: 24px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--main);
+  color: var(--bg);
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.button:hover {
+  opacity: 0.85;
 }
