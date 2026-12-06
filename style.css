@@ -20,7 +20,7 @@ header {
   justify-content: space-between;
   align-items: center;
   gap: 14px;
-  padding: 16px 40px;
+  padding: 12px 40px;
   background: var(--main);
   color: var(--bg);
 }
@@ -63,7 +63,7 @@ nav a:hover {
 
 .hero {
   text-align: center;
-  padding: 64px 24px;
+  padding: 69px 28px;
 }
 
 .hero h1 {
