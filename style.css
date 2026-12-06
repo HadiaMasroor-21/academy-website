@@ -20,7 +20,7 @@ header {
   justify-content: space-between;
   align-items: center;
   gap: 14px;
-  padding: 12px 40px;
+  padding: 8px 40px;
   background: var(--main);
   color: var(--bg);
   position: sticky;
