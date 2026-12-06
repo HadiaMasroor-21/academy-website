@@ -10,7 +10,7 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family:  sans-serif;
   background: var(--bg);
 }
 
@@ -67,7 +67,6 @@ nav a:hover {
   url("images/pexels-cottonbro-7395911.jpg") center / cover no-repeat;
   text-align: center;
   padding: 99px 28px;
-
 }
 
 .hero h1 {
@@ -93,3 +92,42 @@ nav a:hover {
 .button:hover {
   opacity: 0.85;
 }
+
+/* classes card */
+
+.classes {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.classes h2 {
+  color: var(--main);
+  font-size: 2rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 28px 20px;
+  border-radius: 10px;
+  border-top: 4px solid var(--main);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  color: var(--main);
+  margin-bottom: 8px;
+}
+
