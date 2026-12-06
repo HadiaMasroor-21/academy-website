@@ -62,25 +62,30 @@ nav a:hover {
 /* hero section */
 
 .hero {
+  background:
+  linear-gradient(rgba(123, 30, 43, 0.1), rgba(123, 30, 43, 0.1)),
+  url("images/pexels-cottonbro-7395911.jpg") center / cover no-repeat;
   text-align: center;
   padding: 69px 28px;
+
 }
 
 .hero h1 {
-  color: var(--main);
+  color: var(--bg);
   font-size: 2rem;
   margin-bottom: 12px;
 }
 
 .hero p {
   margin-bottom: 24px;
+  color: var(--bg);
 }
 
 .button {
   display: inline-block;
   padding: 12px 28px;
-  background: var(--main);
-  color: var(--bg);
+  background: var(--bg);
+  color: var(--main);
   text-decoration: none;
   border-radius: 6px;
 }
