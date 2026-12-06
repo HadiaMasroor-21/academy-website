@@ -20,7 +20,7 @@ header {
   justify-content: space-between;
   align-items: center;
   gap: 14px;
-  padding: 16px 26px;
+  padding: 16px 40px;
   background: var(--main);
   color: var(--bg);
 }
@@ -28,7 +28,8 @@ header {
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 84px;
+  margin-left: auto;
 }
 
 nav a {
@@ -38,6 +39,24 @@ nav a {
 
 nav a:hover {
   text-decoration: underline;
+  padding: 3px 5px;
+  color: #fbf3e4;
+  opacity: 0.8;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--bg);
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 44px;
+  height: 45px;
 }
 
 /* hero section */
