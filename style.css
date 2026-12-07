@@ -209,12 +209,20 @@ nav a:hover {
     padding: 50px 16px;
   }
 
-    .hero {
-    min-height: 40vh;
+      .hero {
+    flex-direction: column;
+    min-height: auto;
   }
 
   .slide {
-    background-position: center;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+  }
+
+  .hero-content {
+    padding: 24px 16px 40px;
   }
 
   /* Classes */
