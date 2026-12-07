@@ -1,10 +1,10 @@
-/* ===== RANG ===== */
+/* ===== colors ===== */
 :root {
   --main: #7b1e2b;
   --bg: #fbf3e4;
 }
 
-/* ===== BUNYADI ===== */
+/* ===== Body===== */
 * {
   margin: 0;
   padding: 0;
@@ -49,18 +49,21 @@ header {
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 24px;
+  gap: 8px 90px;
   margin-left: auto;
 }
 
 nav a {
   color: var(--bg);
   text-decoration: none;
+  
 }
 
 nav a:hover {
   text-decoration: underline;
   opacity: 0.8;
+  padding: 3px 5px;
+  color: #fbf3e4;
 }
 
 /* ===== BUTTON ===== */
@@ -78,6 +81,7 @@ nav a:hover {
 .button:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+  
 }
 
 /* ===== HERO ===== */
@@ -133,6 +137,13 @@ nav a:hover {
   background: var(--bg);
   color: var(--main);
 }
+.hero .button:hover{
+  background-color: var(--main);
+  color: var(--bg);
+  opacity: 0.8;
+}
+
+
 
 /* ===== CLASSES ===== */
 .classes {
