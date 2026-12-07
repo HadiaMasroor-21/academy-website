@@ -182,7 +182,125 @@ nav a:hover {
   margin-bottom: 8px;
 }
 
-/* ===== MOBILE (hamesha sab se neeche) ===== */
+/* ===== FOOTER ===== */
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--main);
+  color: var(--bg);
+  padding: 50px 40px 0;
+  border-top: 5px solid #e0c9a6;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 36px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.footer-brand img {
+  width: 44px;
+  height: 44px;
+}
+
+.footer-brand span {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+footer h3 {
+  position: relative;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+}
+
+footer h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 3px;
+  background: #e0c9a6;
+  border-radius: 2px;
+}
+
+footer p {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+footer a {
+  display: block;
+  color: var(--bg);
+  text-decoration: none;
+  margin-bottom: 10px;
+  opacity: 0.9;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+footer a:hover {
+  transform: translateX(6px);
+  opacity: 1;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.contact-item i {
+  width: 18px;
+  margin-top: 4px;
+  text-align: center;
+  color: #e0c9a6;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  border-radius: 50%;
+  background: rgba(251, 243, 228, 0.15);
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+
+.socials a:hover {
+  transform: translateY(-4px);
+  background: var(--bg);
+  color: var(--main);
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 40px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(251, 243, 228, 0.3);
+  font-size: 0.9rem;
+}
+
+
+
+
+/* ===== MOBILE (viewwwwwww) ===== */
 @media (max-width: 768px) {
 
   /* Header */
@@ -245,3 +363,20 @@ nav a:hover {
     font-size: 1.6rem;
   }
 }
+
+  /* ==Footer== */
+  footer {
+    padding: 36px 16px 0;
+    text-align: center;
+  }
+
+  .footer-brand,
+  .contact-item,
+  .socials {
+    justify-content: center;
+  }
+
+  footer h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
