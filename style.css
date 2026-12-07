@@ -1,8 +1,10 @@
+/* ===== RANG ===== */
 :root {
   --main: #7b1e2b;
   --bg: #fbf3e4;
 }
 
+/* ===== BUNYADI ===== */
 * {
   margin: 0;
   padding: 0;
@@ -10,11 +12,15 @@
 }
 
 body {
-  font-family:  sans-serif;
+  font-family: sans-serif;
   background: var(--bg);
 }
 
+/* ===== HEADER ===== */
 header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -23,9 +29,21 @@ header {
   padding: 8px 40px;
   background: var(--main);
   color: var(--bg);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--bg);
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 44px;
+  height: 44px;
 }
 
 nav {
@@ -42,58 +60,27 @@ nav a {
 
 nav a:hover {
   text-decoration: underline;
-  padding: 3px 5px;
-  color: #fbf3e4;
   opacity: 0.8;
 }
 
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+/* ===== BUTTON ===== */
+.button {
+  display: inline-block;
+  padding: 14px 32px;
+  background: var(--main);
   color: var(--bg);
   text-decoration: none;
-  font-size: 1.3rem;
   font-weight: bold;
+  border-radius: 6px;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.logo img {
-  width: 44px;
-  height: 45px;
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
 }
 
-
-/* ===== HEADER: MOBILE ===== */
-
-@media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    padding: 12px 16px;
-    gap: 10px;
-  }
-
-  .logo {
-    font-size: 1.1rem;
-  }
-
-  .logo img {
-    width: 36px;
-    height: 36px;
-  }
-
-  nav {
-    margin-left: 0;
-    justify-content: center;
-    gap: 6px 14px;
-  }
-
-  nav a {
-    font-size: 0.9rem;
-  }
-}
-
-/* hero section */
-
+/* ===== HERO ===== */
 .hero {
   position: relative;
   overflow: hidden;
@@ -145,33 +132,9 @@ nav a:hover {
 .hero .button {
   background: var(--bg);
   color: var(--main);
-
-  display: inline-block;
-  padding: 14px 32px;
-  background: var(--main);
-  color: var(--bg);
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 6px;
-  transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
-}
-
-.hero .button {
-  background: var(--bg);
-  color: var(--main);
-}
-
-
-
-  
-
-/* classes card */
-
+/* ===== CLASSES ===== */
 .classes {
   padding: 60px 40px;
   text-align: center;
@@ -208,3 +171,50 @@ nav a:hover {
   margin-bottom: 8px;
 }
 
+/* ===== MOBILE (hamesha sab se neeche) ===== */
+@media (max-width: 768px) {
+
+  /* Header */
+  header {
+    flex-direction: column;
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .logo img {
+    width: 36px;
+    height: 36px;
+  }
+
+  nav {
+    margin-left: 0;
+    justify-content: center;
+    gap: 6px 14px;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+  }
+
+  /* Hero */
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content {
+    padding: 50px 16px;
+  }
+
+  /* Classes */
+  .classes {
+    padding: 40px 16px;
+  }
+
+  .classes h2 {
+    font-size: 1.6rem;
+  }
+}
